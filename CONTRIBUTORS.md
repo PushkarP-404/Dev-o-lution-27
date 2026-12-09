@@ -6,15 +6,20 @@ Thank you for contributing to the DEVOLUTION 2027 website! Please follow the wor
 
 1. **Fork** the repository to your GitHub account.
 2. **Clone** your fork locally:
+
    ```bash
    git clone https://github.com/<your-username>/Dev-o-lution-27.git
    cd Dev-o-lution-27
    ```
+
 3. Add the original repository as `upstream` to keep your fork up to date:
+
    ```bash
    git remote add upstream https://github.com/ossdaiict/Dev-o-lution-27.git
    ```
+
 4. Install dependencies:
+
    ```bash
    npm install
    ```
@@ -30,6 +35,7 @@ git checkout -b <type>/<short-description>
 ```
 
 Examples:
+
 - `feat/schedule-section`
 - `fix/mobile-navbar`
 - `docs/update-readme`
@@ -58,15 +64,20 @@ We use **Conventional Commits** so commit history is clear and consistent.
 ### Step-by-Step Commit Commands
 
 1. Check what files you changed:
+
    ```bash
    git status
    ```
+
 2. Stage your changes:
+
    ```bash
    git add .
    ```
+
    *(Or stage specific files with `git add <file-path>`.)*
 3. Commit with a conventional commit message:
+
    ```bash
    git commit -m "feat(speakers): add speaker grid layout"
    ```
@@ -74,8 +85,12 @@ We use **Conventional Commits** so commit history is clear and consistent.
 ## 4. Push & Open a Pull Request
 
 1. Push your branch to your fork:
+
    ```bash
    git push -u origin <your-branch-name>
    ```
-2. Open a **Pull Request** on GitHub from your branch into `ossdaiict/Dev-o-lution-27:main`.
+
+2. Open a **Pull Request** on GitHub from your branch into `ossdaiict/Dev-o-lution-27:development`.
+Remember to create a PR to ``development`` branch, not main.
+
 3. Make sure `npm run build` and `npm run lint` pass before requesting a review.
